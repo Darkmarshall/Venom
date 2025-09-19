@@ -9,7 +9,7 @@ Channel : https://t.me/Marshlyte
 📌 About
 --------------------------------
 Venon is a Bash-based helper script designed to simplify payload generation 
-and handler configuration using the Metasploit Framework in Termux.  
+and handler configuration using the Metasploit Framework in Termux and any linux evironment.  
 
 It provides:
 - Automatic Metasploit detection and installation (if missing).  
@@ -22,7 +22,7 @@ It provides:
 --------------------------------
 . Clone or download this script:
    ```bash
-1.  git clone
+1.  git clone https://github.com/Darkmarshall/Venom.git
  
 2.  cd Venom
 

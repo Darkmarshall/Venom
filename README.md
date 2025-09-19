@@ -20,11 +20,13 @@ It provides:
 --------------------------------
 ⚙️ Usage
 --------------------------------
-1. Clone or download this script:
+. Clone or download this script:
    ```bash
-   git clone <your-repo-link>
-   cd Venom
-   chmod +x venon.sh
-   bash venom.sh
-     or 
-  ./venom.sh
+1.  git clone
+ 
+2.  cd Venom
+
+2.  chmod +x venon.sh
+
+4.  bash venom.sh
+
